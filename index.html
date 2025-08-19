@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboSky — Родительский контроль</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header__wrap">
+        <a href="#" class="header__logo" aria-label="RoboSky">
+          <img src="images/logo-header.svg" alt="RoboSky" />
+        </a>
+        <nav class="header__nav">
+          <a href="#order" class="button button--primary header__cta">Заказать роутер</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <section class="section hero">
+        <div class="container hero__content">
+          <div class="hero__text">
+            <div class="hero__title-group">
+              <p class="hero__kicker">Рады представить наш новый продукт —</p>
+              <h1 class="hero__title">«Родительский контроль» от компании RoboSky.</h1>
+            </div>
+            <p class="hero__desc">
+              Это инновационное решение, которое поможет вам обеспечить безопасность и благополучие ваших детей в Интернете
+            </p>
+            <div class="hero__cta">
+              <a class="button button--primary" href="#order">Заказать роутер</a>
+            </div>
+          </div>
+          <div class="hero__image">
+            <picture>
+              <source media="(max-width: 480px)" srcset="images/hero-image-mobile-96b43a.png" />
+              <img src="images/hero-image-96b43a.png" alt="Роутер RoboSky" />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <section class="section txt">
+        <div class="container txt__content">
+          <div class="txt__text">
+            <h2 class="txt__title">Управляйте доступом в интернет <br />с помощью нашего Wi‑Fi маршрутизатора</h2>
+            <p class="txt__desc">
+              Просто выберите соответствующую Wi‑Fi сеть на вашем устройстве,
+              и необходимый уровень защиты будет активирован автоматически
+            </p>
+          </div>
+
+          <div class="ages">
+            <div class="age-card age-card--0-6">
+              <div class="age-card__image">
+                <img src="images/age-0-6.png" alt="0-6 лет" />
+              </div>
+              <div class="age-card__body">
+                <span class="chip">0-6 лет</span>
+                <p class="age-card__text">
+                  Максимальная защита для самых маленьких. Автоматическое блокирование нежелательного контента и безопасный доступ только к проверенным ресурсам.
+                </p>
+              </div>
+            </div>
+
+            <div class="age-card age-card--6-12">
+              <div class="age-card__image">
+                <img src="images/age-6-12.png" alt="6-12 лет" />
+              </div>
+              <div class="age-card__body">
+                <span class="chip">6-12 лет</span>
+                <p class="age-card__text">
+                  Расширенные возможности обучения с защитой от неподходящего контента. Поддержка образовательных сайтов и приложений.
+                </p>
+              </div>
+            </div>
+
+            <div class="age-card age-card--12-18">
+              <div class="age-card__image">
+                <img src="images/age-12-18.png" alt="12-18 лет" />
+              </div>
+              <div class="age-card__body">
+                <span class="chip">12-18 лет</span>
+                <p class="age-card__text">
+                  Баланс между безопасностью и свободой. Поддержка учебных нужд и социальных взаимодействий с мониторингом потенциально опасных сайтов.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section filters">
+        <div class="container">
+          <h2 class="filters__title">Что мы фильтруем и блокируем</h2>
+
+          <div class="filters__grid">
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <div class="icon-spot__content icon-spot__content--text">18+</div>
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Материалы для взрослых</h3>
+                <p class="card__desc">
+                  Веб‑сайты, содержащие порнографический, вредоносный или запрещённый контент, в том числе, порнографию, материалы с содержанием рекламы потребления наркотиков, насилия и дискриминации
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-spade.svg" alt="Азартные игры" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Азартные игры</h3>
+                <p class="card__desc">
+                  Веб‑сайты, пропагандирующие или представляющие информацию по азартным играм, включая сайты по азартным онлайн‑играм
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-payment.svg" alt="Платежи" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Платный контент</h3>
+                <p class="card__desc">
+                  Веб‑сайты, которые позволяют пользователям просматривать определенные веб‑страницы, почтовые сообщения или рекламу, проходить по ссылкам или отвечать на запросы
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-downloads.svg" alt="Загрузки" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Загрузки</h3>
+                <p class="card__desc">
+                  Веб‑сайты, предоставляющие совместный доступ к файлам для для их распространения, включая P2P, онлайн хранилище данных и контент мобильных устройств (например, музыка и приложения)
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <div class="icon-spot__content icon-spot__content--search">
+                    <img src="images/icon-search-line1.svg" alt="" />
+                    <img src="images/icon-search-line2.svg" alt="" />
+                  </div>
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Поисковая система</h3>
+                <p class="card__desc">Сайты, выполняющие поиск информации в интернете</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-discord.svg" alt="Сетевое общение" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Сетевое общение</h3>
+                <p class="card__desc">
+                  Веб‑сайты, на которых поддерживается общение между пользователями через текстовый, голосовой или видео‑формат, включая электронную почту, блоги, онлайн‑форумы, IP‑телефонию и видео‑чат
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-telegram.svg" alt="Социальные сети" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Социальные сети</h3>
+                <p class="card__desc">
+                  Веб‑сайты для самовыражения или общения, связывающие людей и их активность по схожим интересам, работе и знакомствам
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-media.svg" alt="Медиа" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Медиа</h3>
+                <p class="card__desc">
+                  Веб‑сайты, на которых предлагается бесплатный, платный, аудио и/или видео контент с подпиской, в том числе, потоковое видео, телепрограммы, музыкальные файлы для скачивания
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <img class="icon-spot__content" src="images/icon-education.svg" alt="Половое образование" />
+                </div>
+                <button class="icon-btn" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </button>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Половое образование</h3>
+                <p class="card__desc">
+                  Веб‑сайты, на которых подробно обсуждаются вопросы половой жизни, рождаемости, безопасного секса и контроля рождаемости, заболеваний, передающихся половым путём
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta">
+        <div class="container cta__wrap">
+          <div class="cta__image">
+            <picture>
+              <source media="(max-width: 480px)" srcset="images/cta-image-mobile.png" />
+              <img src="images/cta-image.png" alt="Семья в интернете" />
+            </picture>
+          </div>
+          <div class="cta__content">
+            <div class="cta__text">
+              <h2 class="cta__title">Подключите «Родительский контроль» от RoboSky прямо сейчас и убедитесь в его эффективности!</h2>
+              <p class="cta__desc">Не упустите возможность защитить своего ребёнка в Интернете и обеспечить ему безопасное и комфортное пребывание в сети.</p>
+            </div>
+            <a class="button button--outline" href="#order">Заказать роутер</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section ui">
+        <div class="container ui__container">
+          <h2 class="ui__section-title">Cards</h2>
+          <div class="ui__cards">
+            <article class="card card--soft">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <div class="icon-spot__content icon-spot__content--text">18+</div>
+                </div>
+                <a class="icon-btn" href="#" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </a>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Материалы для взрослых</h3>
+                <p class="card__desc">Веб‑сайты, содержащие порнографический, вредоносный или запрещённый контент, в том числе, порнографию, материалы с содержанием рекламы потребления наркотиков, насилия и дискриминации</p>
+              </div>
+            </article>
+
+            <article class="card card--strong">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <div class="icon-spot__content icon-spot__content--text">18+</div>
+                </div>
+                <a class="icon-btn" href="#" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </a>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Материалы для взрослых</h3>
+                <p class="card__desc">Веб‑сайты, содержащие порнографический, вредоносный или запрещённый контент, в том числе, порнографию, материалы с содержанием рекламы потребления наркотиков, насилия и дискриминации</p>
+              </div>
+            </article>
+
+            <article class="card card--strong card--fixed-height">
+              <div class="card__head">
+                <div class="icon-spot">
+                  <div class="icon-spot__bg"></div>
+                  <div class="icon-spot__content icon-spot__content--text">18+</div>
+                </div>
+                <a class="icon-btn" href="#" aria-label="Подробнее">
+                  <img src="images/icon-arrow.svg" alt="" />
+                </a>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Материалы для взрослых</h3>
+                <p class="card__desc">Веб‑сайты, содержащие порнографический, вредоносный или запрещённый контент, в том числе, порнографию, материалы с содержанием рекламы потребления наркотиков, насилия и дискриминации</p>
+              </div>
+            </article>
+          </div>
+
+          <h2 class="ui__section-title">Buttons</h2>
+          <div class="ui__row">
+            <div class="ui__col">
+              <div class="ui__label">Default</div>
+              <a class="icon-btn" href="#" aria-label="Default">
+                <img src="images/icon-arrow.svg" alt="" />
+              </a>
+            </div>
+            <div class="ui__col">
+              <div class="ui__label">Hover/Active</div>
+              <a class="icon-btn ui__icon-btn--filled" href="#" aria-label="Hover/Active">
+                <img src="images/hero-cta-arrow.svg" alt="" />
+              </a>
+            </div>
+          </div>
+
+          <div class="ui__buttons">
+            <a href="#" class="button button--primary">Попробовать бесплатно*</a>
+            <a href="#" class="button button--blue ui__btn--fixed">Попробовать бесплатно*</a>
+            <a href="#" class="button button--primary">Попробовать бесплатно*</a>
+            <a href="#" class="button button--outline">Попробовать бесплатно*</a>
+            <a href="#" class="button button--text-blue">Отключить</a>
+            <a href="#" class="button button--text-accent">Отключить</a>
+          </div>
+
+          <h2 class="ui__section-title">Inputs</h2>
+          <div class="ui__inputs">
+            <div class="ui__input-col">
+              <div class="ui__label">Default</div>
+              <input class="input input--placeholder" type="text" placeholder="Номер телефона" />
+            </div>
+            <div class="ui__input-col">
+              <div class="ui__label">Hover/Typing</div>
+              <input class="input input--active" type="text" value="+7(888) 999 99 99" />
+            </div>
+            <div class="ui__input-col">
+              <div class="ui__label">Active</div>
+              <input class="input input--default" type="text" value="+7(888) 999 99 99" />
+            </div>
+            <div class="ui__input-col">
+              <div class="ui__label">Eror</div>
+              <div class="input-group">
+                <input class="input input--error" type="text" value="+7(888) 999 99 99" />
+                <div class="input__error-text">Некорректный email адрес</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="order"></div>
+    </main>
+
+    <div class="modal" id="order-modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+        <button class="modal__close" type="button" aria-label="Закрыть" data-close-modal>
+          <img src="images/close-icon.svg" alt="" />
+        </button>
+        <h3 class="modal__title" id="order-modal-title">Заявка на подключение</h3>
+        <div class="modal__inputs">
+          <div class="input-group">
+            <input id="order-phone" class="input modal__input input--placeholder" type="text" inputmode="tel" placeholder="Номер телефона" />
+            <div class="input__error-text" data-error-for="order-phone" style="display:none;">Укажите телефон в формате +7XXXXXXXXXX</div>
+          </div>
+          <div class="input-group">
+            <input id="order-email" class="input modal__input input--placeholder" type="email" inputmode="email" placeholder="Почта" />
+            <div class="input__error-text" data-error-for="order-email" style="display:none;">Укажите корректный email</div>
+          </div>
+        </div>
+        <button class="button button--primary modal__submit" type="button">Отправить заявку</button>
+      </div>
+    </div>
+
+    <div class="modal modal--success" id="success-modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog modal__dialog--success" role="dialog" aria-modal="true" aria-labelledby="success-title">
+        <button class="modal__close" type="button" aria-label="Закрыть" data-close-modal>
+          <img src="images/close-icon-2.svg" alt="" />
+        </button>
+        <div class="success__icon">
+          <div class="success__ellipse"></div>
+          <img src="images/success-check.svg" alt="Успех" class="success__check" />
+        </div>
+        <div class="success__text">
+          <div class="success__subtitle">Заявка успешно отправлена!</div>
+          <div class="success__title" id="success-title">Наш специалист скоро с вами свяжется</div>
+        </div>
+        <button class="button button--outline success__ok" type="button">Отлично</button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer__wrap">
+        <a class="footer__logo" href="#" aria-label="RoboSky">
+          <img src="images/logo.svg" alt="RoboSky" />
+        </a>
+        <div class="footer__spacer"></div>
+        <div class="footer__socials">
+          <a href="#" aria-label="Telegram" class="footer__social"><img src="images/icon-telegram-fill.svg" alt="Telegram" /></a>
+          <a href="#" aria-label="WhatsApp" class="footer__social"><img src="images/icon-whatsapp-fill.svg" alt="WhatsApp" /></a>
+          <a href="#" aria-label="VK" class="footer__social"><img src="images/icon-vk.svg" alt="VK" /></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
